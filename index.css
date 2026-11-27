@@ -1,0 +1,17 @@
+.buttonText{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.button{
+    background-color: #007AFF;
+    padding: 10px;
+    border-radius: 5px;
+    border: white;
+    cursor: pointer;
+}
+
+.HIHU{
+    width: 100%;
+}
